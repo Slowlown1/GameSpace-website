@@ -1,0 +1,693 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bona+Nova+SC:ital,wght@0,400;0,700;1,400&display=swap');
+:root{
+    --main-color:#8e44ad;
+    --black:#222;
+    --white:#fff;
+    --light-black:#777;
+    --light-white:#fff9;
+    --dark-bg:rgba(0,0,0,.7);
+    --light-bg:#eee;
+    --border: .1rem solid var(--black);
+    --box-shadow:0 .5rem 1rem rgba(0,0,0, .1);
+    --text-shadow:0 1.5rem 3rem rgba(0,0,0, .3);
+    --light-blue:
+
+}
+* {
+    font-family: 'poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+    border: none;
+    text-decoration: none;
+    text-transform: capitalize;
+}
+html{
+    font-size: 62.5%;
+    overflow-x: hidden;
+}
+html::-webkit-scrollbar{
+width: 1rem;
+}
+html::-webkit-scrollbar-track{
+   background-color: var(--white);
+    }
+html::-webkit-scrollbar-thumb{
+    background-color: var(--main-color);
+    }
+section{
+    padding: 5rem 10%;
+}    
+.header{
+    position:sticky;
+    top:0; left:0; right:0;
+    z-index: 1000;
+    background-color: var(--white);
+    display: flex;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    box-shadow: var(--box-shadow);
+    align-items: center;
+    justify-content: space-between;    
+}
+.header .logo{
+    font-weight: 600;
+    font-size:2.5rem;
+    color:var(--black);
+    font-family: Bona Nova SC;
+}
+.header .navbar a{
+    font-size: 2rem;
+    margin-left: 2rem;
+    color:var(--black); 
+}
+.header .navbar a:hover{
+    color: var(--main-color);
+}
+#menu-btn{
+    font-size: 2.5rem;
+    cursor: pointer;
+    color: var(--black);
+    display: none;   
+}
+.home{
+    padding: 0;
+}
+.home .slide{
+    /* text-align: center; */
+    padding: 2rem;
+    display: flex;
+    align-items: center; 
+    height: 90vh;
+    /* justify-content: center;  */
+    background-size: cover !important;
+    background-position: center top !important;   
+    min-height: 60rem;
+}
+.home .slide .content{
+    width: 85rem;
+}
+.home .slide .content span{
+    display:block;
+    font-size: 2rem;
+    color: var(--white);
+    padding-bottom: 1rem;
+    margin-top: 15px;
+    border: 10px black;
+}
+.home .slide .content h3{
+    font-size: 6vw;
+    color: var(--white);
+    /* font-family: Bona Nova SC; */
+    /* text-transform: uppercase; */
+    line-height: 1;
+    text-shadow: var(--text-shadow);
+    padding: 1rem 0;
+
+}
+.btn{
+    display: inline-block;
+    background: var(--black);
+    margin-top: 1rem;
+    color: var(--white);
+    font-size: 1.7rem;
+    padding: 1rem 3rem;
+    cursor: pointer;
+    border: 2px solid white;
+    border-radius: 40px;
+}
+.btn:hover{
+    background: var(--main-color);
+}
+/* .home .slide-active .content{
+    display:inline-block;
+} */
+.home .swiper-button-next,
+.home .swiper-button-prev{
+    top: inherit;
+    left: inherit;
+    bottom: 0;
+    right: 0;
+    height: 7rem;
+    width: 7rem;
+    background: var(--white);
+    color: var(--black); 
+}
+.home .swiper-button-next:hover,
+.home .swiper-button-prev:hover{
+    background: var(--light-pink);
+    color: var(--white);
+}
+.home .swiper-button-next::after,
+.home .swiper-button-prev::after{
+    font-size: 2rem;
+}
+.home .swiper-button-prev{
+    right: inherit;
+}
+
+.home-about{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.home-about .image{
+    flex:1 1 41rem;
+}
+.home-about .image img{
+    width: 100%;
+    border-radius: 40px;
+}
+.home-about .content{
+    flex:1 1 41rem;
+    text-align: center;
+    padding: 3rem;
+    background: var(--light-bg);
+    max-width: 70rem; /* Adjust the maximum width as needed */
+    margin: auto;
+    border-radius: 30px;
+
+}
+.home-about .content h3{
+    font-size: 3rem;
+    color: var(--black);
+}
+.home-about .content p{
+    font-size: 1.3rem;
+    padding: 1rem 0;
+    line-height: 2;
+    color: var(--black);
+}
+.about{
+    display: flex;
+    align-items: center;
+    flex: wrap;
+    gap: 3rem;
+}
+.about .image{
+    flex:1 1 41rem;
+}
+.about .image img{
+    width: 100%;
+}
+.about .content{
+    flex:1 1 41rem;
+    text-align: center;
+}
+.about .content h3{
+    font-size: 3rem;
+    color:var(--black);
+} 
+.about .content p{
+    font-size: 1.5rem;
+    color:var(--light-black);
+    line-height: 2;
+    padding: 1rem 0;
+}
+.heading{
+    background-size: cover !important;
+    background-position: center !important;
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40vh;
+}
+.heading h1{
+    font-size: 8rem;
+    text-transform: uppercase;
+    color: var(--white);
+    text-shadow: var(--text-shadow);
+}
+.services .box-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));
+    gap: 1.5rem;
+}
+
+.services .box-container .box{
+    padding: 3rem 2rem;
+    text-align: center;
+}
+
+.services .box-container .box h2{
+    font-size: large;
+}
+.services .box-container .box p{
+    font-size: large;
+}
+
+.services .box-container .box img{
+    width: 100%;
+    max-width: 250px;
+    border-radius:10%;
+}
+.heading-title{
+    text-align: center;
+    margin-bottom:3rem ;
+    font-size: 6rem;
+    text-transform: uppercase;
+    color: var(--black);
+}
+.registration .registration-form{
+    padding: 2rem;
+    background: var(--light-bg);
+}
+.registration .registration-form .flex{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.registration .registration-form .flex .inputbox{
+    flex:1 1 41rem;
+}
+.registration .registration-form .flex .inputbox input{
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    font-size: 1.6rem;
+    color: var(--light-black);
+    text-transform: none;
+    margin-top: 1.5rem;
+    border: var(--border);
+}
+.registration .registration-form .flex .inputbox input:focus{
+    background: var(--black);
+    color: var(--white);
+}
+.registration .registration-form .flex .inputbox input:focus::placeholder{
+    color: var(--light-white);
+}
+.registration .registration-form .flex .inputbox span{
+    font-size: 1.5rem;
+    color: var(--light-black);
+}
+
+.registration .registration-form .btn{
+    margin-top: 2rem;
+}
+.sign .sign-form{
+    padding: 2rem;
+    background: var(--light-bg);
+}
+.sign .sign-form .flex{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+.sign .sign-form .flex .inputbox{
+    flex:1 1 41rem;
+}
+.sign .sign-form .flex .inputbox input{
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    font-size: 1.6rem;
+    color: var(--light-black);
+    text-transform: none;
+    margin-top: 1.5rem;
+    border: var(--border);
+}
+.sign .sign-form .flex .inputbox input:focus{
+    background: var(--black);
+    color: var(--white);
+}
+.sign .sign-form .flex .inputbox input:focus::placeholder{
+    color: var(--light-white);
+}
+.sign .sign-form .flex .inputbox span{
+    font-size: 1.5rem;
+    color: var(--light-black);
+}
+
+.sign .sign-form .btn{
+    margin-top: 2rem;
+}
+.login .login-form{
+    padding: 2rem;
+    background: var(--light-bg);
+    max-width: 40rem; /* Adjust the maximum width as needed */
+    margin: auto; /* Center the form */
+}
+
+.login .login-form .flex{
+    display: block;
+    gap: 2rem;
+}
+
+.login .login-form .flex .inputbox{
+    margin-bottom: 1.5rem; /* Add space between input fields */
+}
+
+.login .login-form .flex .inputbox input{
+    width: 100%;
+    padding: 1.2rem 1.4rem;
+    font-size: 1.6rem;
+    color: var(--light-black);
+    text-transform: none;
+    margin-top: 1.5rem;
+    border: var(--border);
+}
+
+.login .login-form .flex .inputbox input:focus{
+    background: var(--black);
+    color: var(--white);
+}
+
+.login .login-form .flex .inputbox input:focus::placeholder{
+    color: var(--light-white);
+}
+
+.login .login-form .flex .inputbox span{
+    font-size: 1.5rem;
+    color: var(--light-black);
+}
+
+.login .login-form .btn {
+    margin-top: 2rem;
+    width: 100%; 
+}
+.login .login-form a{
+    text-align: center;
+}
+.profil {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    width: 80%;
+    text-align: left;
+    margin: 40px 150px;
+    background: var(--light-bg);
+}
+
+.profil h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.profil p {
+    font-size: 18px;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+.reservation {
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 30px;
+    width: 30%;
+    text-align: left;
+    margin: 40px 150px;
+    background: var(--light-bg);
+    
+}
+.reservation h3 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+}
+
+.reservation p {
+    font-size: 18px;
+    margin: 10px 0;
+    line-height: 1.5;
+}
+.reservations-title{
+    font-size: 40px;
+    margin-bottom: 20px;
+    text-transform: capitalize;
+    margin: 40px 150px;
+}
+.styled-select {
+    position: relative;
+    width: 200px;
+    height: 34px;
+    overflow: hidden;
+    background: #f0f0f0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.styled-select select {
+    width: 100%;
+    height: 100%;
+    border: none;
+    background: transparent;
+    padding: 8px 12px;
+    font-size: 16px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+}
+.styled-select::after {
+    content: '\25BC';
+    position: absolute;
+    top: 12px;
+    right: 10px;
+    pointer-events: none;
+    color: #666;
+}
+/* General styles for the popups */
+.container {
+    position: relative;
+}
+
+.popup, .popup1 {
+    display: none; /* Hidden by default */
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: rgb(255, 255, 255);
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    z-index: 1001; /* Above the blur effect */
+}
+.popup1 h3{
+    font-size: 4rem;
+    color: var(--black);
+}
+.container .popup1 p{
+    font-size: 3rem;
+    padding: 1rem 0;
+    line-height: 2;
+    color: var(--black);
+}
+/* Button styles */
+
+
+/* Blur effect */
+.blur-background {
+    filter: blur(5px);
+    pointer-events: none; /* Disable interaction with blurred content */
+}
+.footer{
+    background: url(img/gaming-bg.jpg) no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+.footer .box-container {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(25rem,1fr));
+    gap: 3rem;
+}
+.footer .box-container .box h3{
+    color:var(--white);
+    font-size: 2.5rem;
+    padding-bottom: 2rem;
+}
+.footer .box-container .box a{
+    color:var(--light-white);
+    font-size: 1.5rem;
+    padding-bottom: 1rem;
+    display:block;
+}
+.footer .box-container .box a i{
+    color:var(--main-color);
+    padding-right: .5rem;
+    transition: .2s linear;
+}
+.footer .box-container .box a:hover i{
+    padding-right: 2rem;
+}
+.footer .credit{
+    text-align: center;
+    padding-top: 3rem;
+    margin-top: 3rem;
+    border-top: .1rem solid var(--light-white);
+    font-size: 2rem;
+    color: var(--light-white);
+}
+
+.footer .credit span{
+    color: var(--main-color);
+}
+
+
+
+/* media queries */
+@media (max-width:1200px){
+    section{
+        padding: 3rem 5%;
+    }
+}
+@media (max-width:768px){
+    .heading h1{
+        font-size: 4rem;
+    }
+    .heading-title{
+        font-size: 3rem;
+    }
+    #menu-btn{
+        display: inline-block;
+        transition: .2s linear;
+    }
+    #menu-btn.fa-times{
+        transform: rotate(180deg);
+    }
+
+    .header .navbar{
+        position: absolute;
+        top: 99%; left: 0; right: 0;
+        border-top: var(--border);
+        background-color: var(--white);
+        padding: 2rem;
+        transition: .2s linear;
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+
+    }
+    .header .navbar.active{
+        clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+    }
+    .header .navbar a{
+        display: block;
+        margin: 2rem;
+        text-align: center;
+
+    }
+    .profil {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        width: 80%;
+        text-align: left;
+        margin: 40px 50px;
+        background: var(--light-bg);
+    }
+    .reservation {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        width: 80%;
+        text-align: left;
+        margin: 40px 50px;
+        background: var(--light-bg);
+    }
+    .reservations-title{
+    font-size: 30px;
+    margin-bottom: 20px;
+    margin: 40px 50px;
+    }
+    .heading{
+        background-size: cover !important;
+        background-position: center !important;
+        padding-top: 10rem;
+        padding-bottom: 10rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 20vh;
+    }
+    .profil h3 {
+        font-size: 30px;
+    }
+    
+    .profil p {
+        font-size: 15px;
+    }
+    .reservation h3 {
+        font-size: 30px;
+    }
+    
+    .reservation p {
+        font-size: 15px;
+    }
+    .home .slide{
+        background-position: right 35% bottom 45% !important;   
+    }
+
+    
+}
+@media (max-width:991px){
+    html{
+        font-size: 55%;
+}
+    section{
+        padding: 3rem 2rem;
+    }
+    .home .slide .content h3{
+        font-size: 10vw;
+    }
+    .home .slide {
+        background: center;
+    }
+    .home .slide .content h3{
+        font-size: 10vw;
+    }
+    .profil {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        width: 80%;
+        text-align: left;
+        margin: 40px 50px;
+        background: var(--light-bg);
+    }
+    .reservation {
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        width: 80%;
+        text-align: left;
+        margin: 40px 50px;
+        background: var(--light-bg);
+        }
+        .heading{
+            background-size: cover !important;
+            background-position: center !important;
+            padding-top: 10rem;
+            padding-bottom: 10rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 20rem;
+        }
+        .profil h3 {
+            font-size: 25px;
+        }
+        
+        .profil p {
+            font-size: 15px;
+        }
+        .reservation h3 {
+            font-size: 25px;
+        }
+        
+        .reservation p {
+            font-size: 15px;
+        }
+        .home .slide{
+            background-position: right 35% bottom 45% !important;
+        }   
+}
+
+
+@media (max-width:450px){
+
+    html{
+        font-size: 55%;
+}
+
+}
